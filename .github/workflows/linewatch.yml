@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       # The steps of Rifqio/linewatch/scan-action, inlined: a public repository
       # can't use an action from a private one. Git Bash is named because the
-      # first bash on this Windows runner's PATH is WSL's.
+      # first bash on this Windows runner's PATH is WSL's (short path: no spaces).
       - name: Scan with Linewatch
         shell: '"C:\Program Files\Git\bin\bash.exe" --noprofile --norc -eo pipefail {0}'
         env:
