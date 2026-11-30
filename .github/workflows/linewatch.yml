@@ -17,7 +17,7 @@ jobs:
       # can't use an action from a private one. Git Bash is named because the
       # first bash on this Windows runner's PATH is WSL's (short path: no spaces).
       - name: Scan with Linewatch
-        shell: C:\PROGRA~1\Git\bin\bash.exe --noprofile --norc -eo pipefail {0}
+        shell: C:\PROGRA~1\Git\bin\bash.exe --noprofile --norc -eo pipefail "{0}"
         env:
           LW_HOST: http://localhost:5181
           QUALITY_TOKEN: ${{ secrets.LINEWATCH_TOKEN }}
